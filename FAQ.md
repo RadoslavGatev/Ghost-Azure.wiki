@@ -1,3 +1,9 @@
+# Will pushing/merging to my repo cause an immediate deployment?
+It depends on [isManualIntegration ](https://docs.microsoft.com/en-us/dotnet/api/microsoft.azure.management.websites.models.sitesourcecontrol.ismanualintegration?view=azure-dotnet) property of your Web App resouce. If you deployed using the `azuredeploy.json` template in this repo it will be set to `true`. True means that it won't be automatically deployed.
+
+You can check your Web App resource using Azure Resource Explorer.
+It is located under subscriptions/{YOUR_SUBSCRIPTION}/resourceGroups/{YOUR_RESOURCE_GROUP/providers/Microsoft.Web/sites/{YOUR_WEB_APP_NAME}/sourcecontrols/web
+
 # How to upgrade your blog?
 Recommended prerequisite:
 Although the default behavior of Deployment options is to persist the files not included in the repository, I tend to back up my database by downloading it. You can use your preferred method for doing backups.
